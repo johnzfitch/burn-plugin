@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/post_edit_rustfmt.sh \"$TOOL_INPUT_FILE_PATH\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

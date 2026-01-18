@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "burn-docs": {
+      "command": "llmx-mcp",
+      "args": [],
+      "env": {
+        "LLMX_STORAGE_DIR": "./data/indexes"
+      }
+    }
+  }
+}

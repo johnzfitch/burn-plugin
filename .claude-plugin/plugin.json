@@ -1,0 +1,7 @@
+{
+  "name": "burn-expert",
+  "version": "0.1.0",
+  "description": "Comprehensive Burn deep learning framework expert. Application development, training workflows, model import, backend extension, and framework contribution.",
+  "keywords": ["burn", "rust", "deep-learning", "ml", "onnx", "tensor"],
+  "mcpServers": "./.mcp.json"
+}
